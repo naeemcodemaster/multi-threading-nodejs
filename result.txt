@@ -1,5 +1,5 @@
 
-========== Normal Processing without multi threading =================
+========== Normal Processing without multi threading Output =================
 [ 'four.PNG', 'one.PNG', 'three.PNG', 'two.PNG' ]
 four.PNG processed!
 one.PNG processed!
@@ -10,4 +10,22 @@ NORMAL PROCESSING
 ==============================
 Total time: 4677ms (4.68s)
 Avearge image time: 1169.25ms)
+==============================
+
+
+
+
+================= Multithreading processing Output ===============
+==============================
+MULTITHREADING PROCESSING
+==============================
+Total time: 9ms (0.01s)
+Avearge image time: 2.25ms)
+==============================
+
+==============================
+WORKER POOL PROCESSING
+==============================
+Total time: 2097ms (2.10s)
+Average image time: 524.25ms
 ==============================
