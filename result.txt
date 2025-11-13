@@ -1,0 +1,13 @@
+
+========== Normal Processing without multi threading =================
+[ 'four.PNG', 'one.PNG', 'three.PNG', 'two.PNG' ]
+four.PNG processed!
+one.PNG processed!
+three.PNG processed!
+two.PNG processed!
+==============================
+NORMAL PROCESSING
+==============================
+Total time: 4677ms (4.68s)
+Avearge image time: 1169.25ms)
+==============================
